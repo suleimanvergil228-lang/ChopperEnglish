@@ -1,0 +1,11 @@
+{
+  "name": "Chopper English",
+  "short_name": "Chopper English",
+  "description": "Learn English from zero to B2 with lessons, flashcards, slang and an AI tutor.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f9ff",
+  "theme_color": "#1677f2",
+  "icons": [{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
